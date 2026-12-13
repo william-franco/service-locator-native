@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented in this file.
 
+## 2026-12-13
+
+- Removed obsolete `build_runner` step from the README coverage section (mocks no longer use code generation).
+- Commit: :memo: Updated README coverage instructions after Mocktail migration.
+
 ## 2026-12-12
 
 - Aligned with Flutter 3.50 stable / Dart ^3.14.3 (test_version baseline); JDK 25 unchanged.
