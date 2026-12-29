@@ -20,14 +20,14 @@ flowchart LR
 
 | Technology | Version |
 |------------|---------|
-| Dart SDK | ^3.14.0 |
-| material_ui | ^1.11.0 |
-| cupertino_icons | ^1.0.8 |
+| Dart SDK | ^3.14.4 |
+| cupertino_icons | ^2.0.0 |
+| material_ui | ^1.13.0 |
 | flutter_lints | ^6.0.0 |
-| Gradle | 9.5.0 |
+| Gradle | 9.9.4 |
 | Android Gradle Plugin | 9.3.1 |
 | Kotlin | 2.4.20 |
-| NDK | 30.0.16248370 |
+| NDK | 28.2.13676358 |
 | compileSdk / targetSdk | 36 |
 | minSdk | 29 |
 | JVM | 25 |
@@ -44,7 +44,6 @@ lib/
 ```
 
 ## Coverage
-
 
 flutter test --coverage
 
